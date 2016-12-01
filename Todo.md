@@ -6,6 +6,7 @@
 * Actor Generator
 * Specs2 or ScalaTest
 * Swagger API explorer
+* WebSocket command generator
 * Client SDK generator for like Android, iOS, AngularJS REST API.
 * Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
 * Dashboard(Admin)
