@@ -3,11 +3,11 @@
 * Generates json views, a controller and a controller unit test for the given domain class
 * Generates a service class and associated unit test for the given domain class
 * Data source(DAO) generator for using Slick or Reactive Streams API to perform data source basic CRUD operations.
-* Client SDK generator for like Android, iOS, AngularJS REST API.
-* Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
 * Actor Generator
 * Specs2 or ScalaTest
 * Swagger API explorer
+* Client SDK generator for like Android, iOS, AngularJS REST API.
+* Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
 * Dashboard(Admin)
 * Kamon 
 * Docker
