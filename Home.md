@@ -9,7 +9,7 @@ Welcome to the playback-scala.g8 wiki!
   * Actor Generator
   * Rest API generator
   * WebSocket command generator
-  * Client SDK generator like Android, iOS, AngularJS REST API.
+  * Client SDK generator for Android, iOS, AngularJS REST API.
   * Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
 * Testing
   * ScalaTest
@@ -18,6 +18,7 @@ Welcome to the playback-scala.g8 wiki!
 * Performance
   * [Gatling](http://gatling.io)
   * [ScalaMeter](https://scalameter.github.io/)
+  * [sbt-jmh](https://github.com/ktoso/sbt-jmh)
 * Style
   * Scalariform: Automatic code reforming on compile.
   * Scalastyle: Scala style checker with very strict rules.
