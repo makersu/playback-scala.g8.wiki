@@ -22,6 +22,8 @@ Welcome to the playback-scala.g8 wiki!
 
 [LoopBack command line](https://loopback.io/doc/en/lb2/Command-line-tools.html)
 
+[Spring Roo command line](http://docs.spring.io/spring-roo/reference/html/command-index.html)
+
 [Yeoman command line](https://github.com/yeoman/yo)
 
 [Bassbox](https://github.com/baasbox/baasbox)
