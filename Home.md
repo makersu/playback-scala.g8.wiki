@@ -15,7 +15,10 @@ Welcome to the playback-scala.g8 wiki!
 * Testing
   * ScalaTest
   * Specs2
-  * Gatling
+  * [ScalaCheck](https://scalacheck.org/)
+* Performance
+  * [Gatling](http://gatling.io)
+  * [ScalaMeter](https://scalameter.github.io/)
 * Style
   * Scalariform: Automatic code reforming on compile.
   * Scalastyle: Scala style checker with very strict rules.
