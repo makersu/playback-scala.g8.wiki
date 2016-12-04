@@ -12,8 +12,6 @@ Welcome to the playback-scala.g8 wiki!
   * WebSocket command generator
   * Client SDK generator for like Android, iOS, AngularJS REST API.
   * Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
-* Swagger API explorer
-* Dashboard(Admin console) generator from controllers
 * Testing
   * ScalaTest
   * Specs2
@@ -26,6 +24,9 @@ Welcome to the playback-scala.g8 wiki!
   * Elastic ELK Stack/Grafana
   * Kamon
 * Visualization
+  * Swagger API explorer
+  * Dashboard(Admin console) generator from controllers
+* Virtualization
   * Docker
   * Mesos
 
