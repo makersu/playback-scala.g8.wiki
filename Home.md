@@ -10,7 +10,7 @@ Welcome to the playback-scala.g8 wiki!
   * Actor Generator
   * Rest API generator
   * WebSocket command generator
-  * Client SDK generator for like Android, iOS, AngularJS REST API.
+  * Client SDK generator like Android, iOS, AngularJS REST API.
   * Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
 * Testing
   * ScalaTest
