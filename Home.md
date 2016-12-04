@@ -2,7 +2,7 @@ Welcome to the playback-scala.g8 wiki!
 
 ### Todo List
 * Generator
-  * Domain model class generator(case class) 
+  * Domain model class(case class) generator 
   * Generates json views, a controller and a controller unit test for the given domain class
   * Generates a service class and associated unit test for the given domain class
   * Data source(DAO) generator for using Slick or [Akka Streams connectors](https://github.com/akka/alpakka) to perform data source basic CRUD operations.
