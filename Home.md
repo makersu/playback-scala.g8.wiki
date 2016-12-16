@@ -41,7 +41,7 @@ Welcome to the playback-scala.g8 wiki!
 
 [Yeoman command line](https://github.com/yeoman/yo)
 
-[ruby on rails](http://guides.rubyonrails.org/command_line.html)
+[Ruby on Rails command line](http://guides.rubyonrails.org/command_line.html)
 
 [Bassbox](https://github.com/baasbox/baasbox)
 
