@@ -35,11 +35,11 @@ Welcome to the playback-scala.g8 wiki!
 
 [Grails command line](http://docs.grails.org/latest/guide/commandLine.html)
 
-[Spring Roo command line](http://docs.spring.io/spring-roo/reference/html/command-index.html)
-
 [LoopBack command line](https://loopback.io/doc/en/lb2/Command-line-tools.html)
 
 [Yeoman command line](https://github.com/yeoman/yo)
+
+[Spring Roo command line](http://docs.spring.io/spring-roo/reference/html/command-index.html)
 
 [Ruby on Rails command line](http://guides.rubyonrails.org/command_line.html)
 
