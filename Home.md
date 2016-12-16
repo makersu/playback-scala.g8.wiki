@@ -11,6 +11,9 @@ Welcome to the playback-scala.g8 wiki!
   * WebSocket command generator
   * Client SDK generator for Android, iOS, AngularJS REST API.
   * Built-in User model to register and authenticate users of the app locally or against third-party services(OAuth).
+* Visualization
+  * Swagger API explorer
+  * Dashboard(Admin console) generator from controllers
 * Testing
   * ScalaTest
   * Specs2
@@ -26,9 +29,6 @@ Welcome to the playback-scala.g8 wiki!
 * Monitoring
   * Elastic ELK Stack/Grafana
   * Kamon
-* Visualization
-  * Swagger API explorer
-  * Dashboard(Admin console) generator from controllers
 * Virtualization
   * Docker
   * Mesos
@@ -40,6 +40,8 @@ Welcome to the playback-scala.g8 wiki!
 [LoopBack command line](https://loopback.io/doc/en/lb2/Command-line-tools.html)
 
 [Yeoman command line](https://github.com/yeoman/yo)
+
+[ruby on rails](http://guides.rubyonrails.org/command_line.html)
 
 [Bassbox](https://github.com/baasbox/baasbox)
 
