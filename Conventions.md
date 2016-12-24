@@ -4,8 +4,8 @@ HTTP Method | URI | Controller Action
 ----------- | --- | -----------------
 GET | /books | index
 GET | /books/${id} | show
-GET | /books/create | create
-GET | /books/${id}/edit | edit
+GET | /books/create | create*
+GET | /books/${id}/edit | edit*
 POST | /books | save
 PUT | /books/${id} | update
 DELETE | /books/${id} | delete
